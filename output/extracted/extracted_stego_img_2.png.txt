@@ -1,0 +1,1 @@
+INTEL: Data exfiltration from target server successful. Payload 0xDEADBEEF confirmed. Clearing logs in 5 mins. Meet at safehouse Gamma.

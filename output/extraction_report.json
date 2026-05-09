@@ -1,0 +1,32 @@
+[
+    {
+        "filename": "stego_audio_0.wav",
+        "extracted_payload": "INTEL: Data exfiltration from target server successful. Payload 0xDEADBEEF confirmed. Clearing logs in 5 mins. Meet at safehouse Gamma.",
+        "is_valid": true,
+        "original_payload": "INTEL: Data exfiltration from target server successful. Payload 0xDEADBEEF confirmed. Clearing logs in 5 mins. Meet at safehouse Gamma."
+    },
+    {
+        "filename": "stego_audio_1.wav",
+        "extracted_payload": "SIGNAL: The owl flies at midnight. Repeat, the owl flies at midnight. Confirm reception via channel 7. Authentication code: RED-WOLF-99.",
+        "is_valid": true,
+        "original_payload": "SIGNAL: The owl flies at midnight. Repeat, the owl flies at midnight. Confirm reception via channel 7. Authentication code: RED-WOLF-99."
+    },
+    {
+        "filename": "stego_img_0.png",
+        "extracted_payload": "CONFIDENTIAL: Project Manhattan coordinates 40.7128N 74.0060W. Immediate extraction required. Do not fail. Backup at 40.7484N 73.9857W.",
+        "is_valid": true,
+        "original_payload": "CONFIDENTIAL: Project Manhattan coordinates 40.7128N 74.0060W. Immediate extraction required. Do not fail. Backup at 40.7484N 73.9857W."
+    },
+    {
+        "filename": "stego_img_1.png",
+        "extracted_payload": "URGENT: Agent Orange compromised. Vault password is 'Hunter2-Secure-Long-Password-2026'. Abort mission now. Secondary contact via signal.",
+        "is_valid": true,
+        "original_payload": "URGENT: Agent Orange compromised. Vault password is 'Hunter2-Secure-Long-Password-2026'. Abort mission now. Secondary contact via signal."
+    },
+    {
+        "filename": "stego_img_2.png",
+        "extracted_payload": "INTEL: Data exfiltration from target server successful. Payload 0xDEADBEEF confirmed. Clearing logs in 5 mins. Meet at safehouse Gamma.",
+        "is_valid": true,
+        "original_payload": "INTEL: Data exfiltration from target server successful. Payload 0xDEADBEEF confirmed. Clearing logs in 5 mins. Meet at safehouse Gamma."
+    }
+]

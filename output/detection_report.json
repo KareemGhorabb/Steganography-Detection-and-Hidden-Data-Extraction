@@ -1,0 +1,272 @@
+[
+    {
+        "filename": "clean_audio_0.wav",
+        "stego_detected": true,
+        "confidence_score": 0.4,
+        "methods": [
+            {
+                "method": "entropy",
+                "value": 7.8770639886888185
+            },
+            {
+                "method": "audio_fft",
+                "high_freq_ratio": 0.00018833289352011655
+            }
+        ]
+    },
+    {
+        "filename": "clean_audio_1.wav",
+        "stego_detected": true,
+        "confidence_score": 0.4,
+        "methods": [
+            {
+                "method": "entropy",
+                "value": 7.8770639886888185
+            },
+            {
+                "method": "audio_fft",
+                "high_freq_ratio": 0.00018833289352011655
+            }
+        ]
+    },
+    {
+        "filename": "clean_img_0.png",
+        "stego_detected": false,
+        "confidence_score": 0.0,
+        "methods": [
+            {
+                "method": "entropy",
+                "value": 4.519636954386149
+            },
+            {
+                "method": "chi_square_stat",
+                "value": 22203.769570027034
+            },
+            {
+                "method": "rs_analysis",
+                "R": 2645,
+                "S": 0
+            }
+        ]
+    },
+    {
+        "filename": "clean_img_1.png",
+        "stego_detected": false,
+        "confidence_score": 0.0,
+        "methods": [
+            {
+                "method": "entropy",
+                "value": 4.519636954386149
+            },
+            {
+                "method": "chi_square_stat",
+                "value": 22203.769570027034
+            },
+            {
+                "method": "rs_analysis",
+                "R": 2645,
+                "S": 0
+            }
+        ]
+    },
+    {
+        "filename": "clean_img_2.png",
+        "stego_detected": false,
+        "confidence_score": 0.0,
+        "methods": [
+            {
+                "method": "entropy",
+                "value": 4.519636954386149
+            },
+            {
+                "method": "chi_square_stat",
+                "value": 22203.769570027034
+            },
+            {
+                "method": "rs_analysis",
+                "R": 2645,
+                "S": 0
+            }
+        ]
+    },
+    {
+        "filename": "cover_audio_0.wav",
+        "stego_detected": true,
+        "confidence_score": 0.4,
+        "methods": [
+            {
+                "method": "entropy",
+                "value": 7.8770639886888185
+            },
+            {
+                "method": "audio_fft",
+                "high_freq_ratio": 0.00018833289352011655
+            }
+        ]
+    },
+    {
+        "filename": "cover_audio_1.wav",
+        "stego_detected": true,
+        "confidence_score": 0.4,
+        "methods": [
+            {
+                "method": "entropy",
+                "value": 7.8770639886888185
+            },
+            {
+                "method": "audio_fft",
+                "high_freq_ratio": 0.00018833289352011655
+            }
+        ]
+    },
+    {
+        "filename": "cover_img_0.png",
+        "stego_detected": false,
+        "confidence_score": 0.0,
+        "methods": [
+            {
+                "method": "entropy",
+                "value": 4.519636954386149
+            },
+            {
+                "method": "chi_square_stat",
+                "value": 22203.769570027034
+            },
+            {
+                "method": "rs_analysis",
+                "R": 2645,
+                "S": 0
+            }
+        ]
+    },
+    {
+        "filename": "cover_img_1.png",
+        "stego_detected": false,
+        "confidence_score": 0.0,
+        "methods": [
+            {
+                "method": "entropy",
+                "value": 4.519636954386149
+            },
+            {
+                "method": "chi_square_stat",
+                "value": 22203.769570027034
+            },
+            {
+                "method": "rs_analysis",
+                "R": 2645,
+                "S": 0
+            }
+        ]
+    },
+    {
+        "filename": "cover_img_2.png",
+        "stego_detected": false,
+        "confidence_score": 0.0,
+        "methods": [
+            {
+                "method": "entropy",
+                "value": 4.519636954386149
+            },
+            {
+                "method": "chi_square_stat",
+                "value": 22203.769570027034
+            },
+            {
+                "method": "rs_analysis",
+                "R": 2645,
+                "S": 0
+            }
+        ]
+    },
+    {
+        "filename": "stego_audio_0.wav",
+        "stego_detected": true,
+        "confidence_score": 1.0,
+        "methods": [
+            {
+                "method": "entropy",
+                "value": 7.8772848564719276
+            },
+            {
+                "method": "audio_fft",
+                "high_freq_ratio": 0.0005044427711465982
+            }
+        ]
+    },
+    {
+        "filename": "stego_audio_1.wav",
+        "stego_detected": true,
+        "confidence_score": 1.0,
+        "methods": [
+            {
+                "method": "entropy",
+                "value": 7.877311548705217
+            },
+            {
+                "method": "audio_fft",
+                "high_freq_ratio": 0.0005065457018662966
+            }
+        ]
+    },
+    {
+        "filename": "stego_img_0.png",
+        "stego_detected": true,
+        "confidence_score": 1.0,
+        "methods": [
+            {
+                "method": "entropy",
+                "value": 7.136380381088487
+            },
+            {
+                "method": "chi_square_stat",
+                "value": 21409.95818611645
+            },
+            {
+                "method": "rs_analysis",
+                "R": 2642,
+                "S": 1
+            }
+        ]
+    },
+    {
+        "filename": "stego_img_1.png",
+        "stego_detected": true,
+        "confidence_score": 0.8,
+        "methods": [
+            {
+                "method": "entropy",
+                "value": 7.0993461474826605
+            },
+            {
+                "method": "chi_square_stat",
+                "value": 21437.244733199394
+            },
+            {
+                "method": "rs_analysis",
+                "R": 2646,
+                "S": 0
+            }
+        ]
+    },
+    {
+        "filename": "stego_img_2.png",
+        "stego_detected": true,
+        "confidence_score": 1.0,
+        "methods": [
+            {
+                "method": "entropy",
+                "value": 7.105407847349975
+            },
+            {
+                "method": "chi_square_stat",
+                "value": 21445.0445220882
+            },
+            {
+                "method": "rs_analysis",
+                "R": 2636,
+                "S": 2
+            }
+        ]
+    }
+]
